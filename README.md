@@ -37,7 +37,7 @@
 | 公开站 | [stock888.app](https://stock888.app) |
 | 微信公众号 | 搜索「历元智能投研」 |
 | 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
-| X | [@jimmywong666](https://x.com/jimmywong666) |
+| X | [@antares_liyuan](https://x.com/antares_liyuan) |
 | 抖音 | 搜索「历元智能投研」 |
 
 <sub>公开信息整理与研究方法讨论，不构成投资建议。Not financial advice.</sub>
