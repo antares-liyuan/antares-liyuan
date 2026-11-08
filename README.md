@@ -1,0 +1,43 @@
+<p align="center"><img src="assets/banner.jpg" alt="历元 Antares · 对数据较真" width="100%"></p>
+
+<h2 align="center">历元 Antares · 对数据较真 | Data, double-checked.</h2>
+
+<p align="center">A股 · 港股 · 美股 &nbsp;|&nbsp; 量化 × 基本面多因子研究 &nbsp;|&nbsp; Quant × fundamental multi-factor research</p>
+
+---
+
+### 在做什么
+
+- **[历元智能投研公开站](https://stock888.app)**：免费开放的公开信息入口，包括公司事件时间线、港股 IPO 招股资料库、研究专栏。每条信息都标注来源和日期。
+- **历元智能投研小程序**（即将上线）：手机上跟踪关注的公司、看港股打新资料和每日要点。[浏览器预览](https://stock888.app/mini-preview/)
+- **Antares 多因子研究系统**：自研的量化 × 基本面研究框架，覆盖短线、中线、长线三个周期，可定制部署。
+
+### 研究原则
+
+- **只用当时看得到的数据**：回测里的财报只用当时已经公告的版本，不偷看未来（point-in-time）。
+- **结论写下证伪条件**：每个判断都写清楚什么情况下算错了。
+- **失败的模型也复盘**：比如美股长线模型回测无效，照样公开记录。
+- **数据对两遍**：关键数字双源复核，取不到的明确写「信息不足」。
+
+### 不做什么
+
+不提供投资建议、个股推荐、目标价或买卖时机；不做收益承诺。公开内容只讨论研究方法和公开数据的历史统计。
+
+### 仓库
+
+| 仓库 | 内容 |
+|---|---|
+| [research-notes](https://github.com/antares-liyuan/research-notes) | 研究专栏方法论文章：只讲方法，不涉及个股 |
+| [tg-markdown](https://github.com/antares-liyuan/tg-markdown) | 小工具：把 Markdown 安全地转成 Telegram 消息格式（零依赖 Python） |
+
+### 关注
+
+| 平台 | 入口 |
+|---|---|
+| 公开站 | [stock888.app](https://stock888.app) |
+| 微信公众号 | 搜索「历元智能投研」 |
+| 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
+| X | [@jimmywong666](https://x.com/jimmywong666) |
+| 抖音 | 搜索「历元智能投研」 |
+
+<sub>公开信息整理与研究方法讨论，不构成投资建议。Not financial advice.</sub>
