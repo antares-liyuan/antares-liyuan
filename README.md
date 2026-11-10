@@ -46,8 +46,10 @@
 | 平台 | 入口 |
 |---|---|
 | 公开站 | [stock888.app](https://stock888.app) |
-| 微信公众号 | 搜索「历元智能投研」 |
+| 微信公众号 / 视频号 | 搜索「历元智能投研」 |
 | 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
+| 雪球 | [历元智能投研](https://xueqiu.com/u/9859447812) |
+| 今日头条 | [历元智能投研](https://www.toutiao.com/c/user/token/CizyrzxVwDMgkrKObknmW6UUL-UGfQGtvSOrlmAuqtKIpMucpwSEEacoxZ-YihpJCjwAAAAAAAAAAAAAUR-UMQgb09VeBc1jw5Jn0JRSidB677TES4l4qqprdtH5nl_mNn-sKamrsKnN7ufQqXoQt6GhDhjDxYPqBCIBAy6E_-w=/) |
 | X | [@antares_liyuan](https://x.com/antares_liyuan) |
 | 抖音 | 搜索「历元智能投研」 |
 
