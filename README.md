@@ -25,10 +25,21 @@
 
 ### 仓库
 
+**研究**
+
 | 仓库 | 内容 |
 |---|---|
 | [research-notes](https://github.com/antares-liyuan/research-notes) | 研究专栏方法论文章：只讲方法，不涉及个股 |
-| [tg-markdown](https://github.com/antares-liyuan/tg-markdown) | 小工具：把 Markdown 安全地转成 Telegram 消息格式（零依赖 Python） |
+
+**开源小工具**（都是研究系统日常在用的部件，单文件、尽量零依赖）
+
+| 仓库 | 内容 |
+|---|---|
+| [tg-markdown](https://github.com/antares-liyuan/tg-markdown) | Markdown → Telegram 消息格式；表格自动转卡片，适配手机端（Python） |
+| [multi-notify](https://github.com/antares-liyuan/multi-notify) | 一个函数同时推送到 Telegram / 邮件 / 企业微信 / Server酱 / PushPlus / Bark / Webhook（Python 标准库） |
+| [wechat-mp-format](https://github.com/antares-liyuan/wechat-mp-format) | Markdown → 微信公众号编辑器可直接粘贴的排版（Python） |
+| [shared-ratelimit](https://github.com/antares-liyuan/shared-ratelimit) | 多个程序共用一个 API 账号时的共享限频器 + 调用计数（Python 标准库） |
+| [wx-cloud-relay](https://github.com/antares-liyuan/wx-cloud-relay) | 小程序云开发中转模板：境外 API 免备案接入，白名单 + 缓存 + 兜底（Node.js） |
 
 ### 关注
 
