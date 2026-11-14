@@ -9,7 +9,7 @@
 ### 在做什么
 
 - **[历元智能投研公开站](https://stock888.app)**：免费开放的公开信息入口，包括公司事件时间线、港股 IPO 招股资料库、研究专栏。每条信息都标注来源和日期。
-- **历元智能投研小程序**（即将上线）：手机上跟踪关注的公司、看港股打新资料和每日要点。[浏览器预览](https://stock888.app/mini-preview/)
+- **历元智能投研小程序**（已上线）：手机上跟踪关注的公司、看港股打新资料和每日要点。微信扫下方小程序码，或在微信搜一搜「历元智能投研」。
 - **Antares 多因子研究系统**：自研的量化 × 基本面研究框架，覆盖短线、中线、长线三个周期，可定制部署。
 
 ### 研究原则
@@ -46,11 +46,14 @@
 | 平台 | 入口 |
 |---|---|
 | 公开站 | [stock888.app](https://stock888.app) |
+| 微信小程序 | 搜索「历元智能投研」，或扫下方小程序码 |
+| 雪球 | [历元Antares](https://xueqiu.com/u/9859447812) |
 | 微信公众号 / 视频号 | 搜索「历元智能投研」 |
-| 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
-| 雪球 | [历元智能投研](https://xueqiu.com/u/9859447812) |
-| 今日头条 | [历元智能投研](https://www.toutiao.com/c/user/token/CizyrzxVwDMgkrKObknmW6UUL-UGfQGtvSOrlmAuqtKIpMucpwSEEacoxZ-YihpJCjwAAAAAAAAAAAAAUR-UMQgb09VeBc1jw5Jn0JRSidB677TES4l4qqprdtH5nl_mNn-sKamrsKnN7ufQqXoQt6GhDhjDxYPqBCIBAy6E_-w=/) |
-| X | [@antares_liyuan](https://x.com/antares_liyuan) |
 | 抖音 | 搜索「历元智能投研」 |
+| X | [@antares_liyuan](https://x.com/antares_liyuan) |
+| 今日头条 | [历元研究笔记](https://www.toutiao.com/c/user/token/CizyrzxVwDMgkrKObknmW6UUL-UGfQGtvSOrlmAuqtKIpMucpwSEEacoxZ-YihpJCjwAAAAAAAAAAAAAUR-UMQgb09VeBc1jw5Jn0JRSidB677TES4l4qqprdtH5nl_mNn-sKamrsKnN7ufQqXoQt6GhDhjDxYPqBCIBAy6E_-w=/) |
+| 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
+
+<p align="center"><img src="assets/miniapp-qrcode.jpg" alt="历元智能投研 微信小程序码" width="180"><br><sub>微信扫码打开「历元智能投研」小程序</sub></p>
 
 <sub>公开信息整理与研究方法讨论，不构成投资建议。Not financial advice.</sub>
