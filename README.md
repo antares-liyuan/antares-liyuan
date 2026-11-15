@@ -47,7 +47,7 @@
 |---|---|
 | 公开站 | [stock888.app](https://stock888.app) |
 | 微信小程序 | 搜索「历元智能投研」，或扫下方小程序码 |
-| 雪球 | [历元Antares](https://xueqiu.com/u/9859447812) |
+| 雪球 | [历元Antares](https://xueqiu.com/antares) |
 | 微信公众号 / 视频号 | 搜索「历元智能投研」 |
 | 抖音 | 搜索「历元智能投研」 |
 | X | [@antares_liyuan](https://x.com/antares_liyuan) |
