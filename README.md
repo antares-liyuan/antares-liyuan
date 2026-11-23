@@ -31,6 +31,12 @@
 |---|---|
 | [research-notes](https://github.com/antares-liyuan/research-notes) | 研究专栏方法论文章：只讲方法，不涉及个股 |
 
+**技术笔记**
+
+| 仓库 | 内容 |
+|---|---|
+| [tech-notes](https://github.com/antares-liyuan/tech-notes) | 技术与科技观察：AI 工具、微信小程序、开发实践（首篇：微信「做个小工具」安装包观察） |
+
 **开源小工具**（都是研究系统日常在用的部件，单文件、尽量零依赖）
 
 | 仓库 | 内容 |
