@@ -10,7 +10,7 @@
 
 - **[Antares 多因子研究系统](https://www.stock888.app)**：自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
 - **[规则模拟盘前向记录](https://github.com/antares-liyuan/forward-record)**：两个规则组合按真实交易规则纸面记账；每次调仓在成交前锁定决策指纹，约一个月后公开原文，任何人都能复算。
-- **方法论审计**：每个被引用的回测结论都按九条清单（前视、幸存者、成本、样本量、持有期重叠、极端值、样本外、多重检验、基准）判定能不能信，审计组件将开源。
+- **方法论审计**：每个被引用的回测结论都按九条清单（前视、幸存者、成本、样本量、持有期重叠、极端值、样本外、多重检验、基准）判定能不能信；审计组件已开源为 [backtest-audit](https://github.com/antares-liyuan/backtest-audit)，方法见[技术报告 No.1](https://github.com/antares-liyuan/research-notes/blob/main/articles/2026-11-27-backtest-credibility-tech-report-01.md)。
 
 ### 研究原则
 
@@ -43,6 +43,7 @@
 
 | 仓库 | 内容 |
 |---|---|
+| [backtest-audit](https://github.com/antares-liyuan/backtest-audit) | 回测结论方法论审计：九条清单（前视/幸存者/成本/样本量/持有期重叠/极端值/样本外/多重检验/基准）+ 引用一致 + 文稿核对，可放进 CI（Python 标准库） |
 | [tg-markdown](https://github.com/antares-liyuan/tg-markdown) | Markdown → Telegram 消息格式；表格自动转卡片，适配手机端（Python） |
 | [multi-notify](https://github.com/antares-liyuan/multi-notify) | 一个函数同时推送到 Telegram / 邮件 / 企业微信 / Server酱 / PushPlus / Bark / Webhook（Python 标准库） |
 | [wechat-mp-format](https://github.com/antares-liyuan/wechat-mp-format) | Markdown → 微信公众号编辑器可直接粘贴的排版（Python） |
