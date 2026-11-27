@@ -8,9 +8,9 @@
 
 ### 在做什么
 
-- **[历元智能投研公开站](https://stock888.app)**：免费开放的公开信息入口，包括公司事件时间线、港股 IPO 招股资料库、研究专栏。每条信息都标注来源和日期。
-- **历元智能投研小程序**（已上线）：手机上跟踪关注的公司、看港股打新资料和每日要点。微信扫下方小程序码，或在微信搜一搜「历元智能投研」。
-- **Antares 多因子研究系统**：自研的量化 × 基本面研究框架，覆盖短线、中线、长线三个周期，可定制部署。
+- **[Antares 多因子研究系统](https://www.stock888.app)**：自研的量化 × 基本面研究框架，覆盖 A 股、港股、美股，短线、中线、长线三个周期；以私有化部署的方式提供，只做研究工具，不提供投资信号。
+- **[规则模拟盘前向记录](https://github.com/antares-liyuan/forward-record)**：两个规则组合按真实交易规则纸面记账；每次调仓在成交前锁定决策指纹，约一个月后公开原文，任何人都能复算。
+- **方法论审计**：每个被引用的回测结论都按九条清单（前视、幸存者、成本、样本量、持有期重叠、极端值、样本外、多重检验、基准）判定能不能信，审计组件将开源。
 
 ### 研究原则
 
@@ -53,8 +53,7 @@
 
 | 平台 | 入口 |
 |---|---|
-| 公开站 | [stock888.app](https://stock888.app) |
-| 微信小程序 | 搜索「历元智能投研」，或扫下方小程序码 |
+| 官网 | [www.stock888.app](https://www.stock888.app) |
 | 雪球 | [历元Antares](https://xueqiu.com/antares) |
 | 微信公众号 / 视频号 | 搜索「历元智能投研」 |
 | 抖音 | 搜索「历元智能投研」 |
@@ -63,6 +62,4 @@
 | 今日头条 | [历元研究笔记](https://www.toutiao.com/c/user/token/CizyrzxVwDMgkrKObknmW6UUL-UGfQGtvSOrlmAuqtKIpMucpwSEEacoxZ-YihpJCjwAAAAAAAAAAAAAUR-UMQgb09VeBc1jw5Jn0JRSidB677TES4l4qqprdtH5nl_mNn-sKamrsKnN7ufQqXoQt6GhDhjDxYPqBCIBAy6E_-w=/) |
 | 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
 
-<p align="center"><img src="assets/miniapp-qrcode.jpg" alt="历元智能投研 微信小程序码" width="180"><br><sub>微信扫码打开「历元智能投研」小程序</sub></p>
-
-<sub>公开信息整理与研究方法讨论，不构成投资建议。Not financial advice.</sub>
+<sub>研究方法讨论与公开数据的历史统计，不构成投资建议；模拟盘为纸面记账。Not financial advice.</sub>
