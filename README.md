@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/banner.jpg" alt="历元 Antares · 对数据较真" width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="历元 Antares · AI 投研，每个结论都可对账" width="100%"></p>
 
-<h2 align="center">历元 Antares · 对数据较真 | Data, double-checked.</h2>
+<h2 align="center">历元 Antares · AI 投研，每个结论都可对账 | AI research, every call on the record.</h2>
 
 <p align="center">A股 · 港股 · 美股 &nbsp;|&nbsp; 量化 × 基本面多因子研究 &nbsp;|&nbsp; Quant × fundamental multi-factor research</p>
 
