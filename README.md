@@ -57,6 +57,7 @@
 | 官网 | [www.stock888.app](https://www.stock888.app) · [研究笔记](https://www.stock888.app/notes/) |
 | 雪球 | [历元Antares](https://xueqiu.com/antares) |
 | 微信公众号 | 搜索「历元智能投研」 |
+| 知乎 | [历元研究](https://www.zhihu.com/people/antares_liyuan) |
 | X | [@antares_liyuan](https://x.com/antares_liyuan) |
 
 <sub>研究方法讨论与公开数据的历史统计，不构成投资建议；模拟盘为纸面记账。Not financial advice.</sub>
