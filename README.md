@@ -54,13 +54,9 @@
 
 | 平台 | 入口 |
 |---|---|
-| 官网 | [www.stock888.app](https://www.stock888.app) |
+| 官网 | [www.stock888.app](https://www.stock888.app) · [研究笔记](https://www.stock888.app/notes/) |
 | 雪球 | [历元Antares](https://xueqiu.com/antares) |
-| 微信公众号 / 视频号 | 搜索「历元智能投研」 |
-| 抖音 | 搜索「历元智能投研」 |
+| 微信公众号 | 搜索「历元智能投研」 |
 | X | [@antares_liyuan](https://x.com/antares_liyuan) |
-| YouTube | [@antares_liyuan](https://www.youtube.com/@antares_liyuan) |
-| 今日头条 | [历元研究笔记](https://www.toutiao.com/c/user/token/CizyrzxVwDMgkrKObknmW6UUL-UGfQGtvSOrlmAuqtKIpMucpwSEEacoxZ-YihpJCjwAAAAAAAAAAAAAUR-UMQgb09VeBc1jw5Jn0JRSidB677TES4l4qqprdtH5nl_mNn-sKamrsKnN7ufQqXoQt6GhDhjDxYPqBCIBAy6E_-w=/) |
-| 小红书 | [历元研究笔记](https://xhslink.cn/o/LMI0PdxBeI) |
 
 <sub>研究方法讨论与公开数据的历史统计，不构成投资建议；模拟盘为纸面记账。Not financial advice.</sub>
