@@ -31,6 +31,7 @@
 | 仓库 | 内容 |
 |---|---|
 | [research-notes](https://github.com/antares-liyuan/research-notes) | 研究专栏方法论文章：只讲方法，不涉及个股 |
+| [ipo-notes](https://github.com/antares-liyuan/ipo-notes) | 新股笔记：美股招股书中文速读、港股上市半年回头看、三地同类新股对比；只整理招股书与公告里的事实，每条注明页码 |
 | [forward-record](https://github.com/antares-liyuan/forward-record) | 规则模拟盘前向记录：每次调仓在成交前加盐哈希锁定、哈希链账本，约一个月后公开原文，任何人可用 `verify.py` 复算（纸面记账，非投资建议） |
 
 **技术笔记**
